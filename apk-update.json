@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "package": "com.zhou.bida98phang",
+  "versionCode": 12,
+  "versionName": "v-fix1",
+  "apkUrl": "https://namh38873-code.github.io/mz-bida-updates/apk/MZ-BIDA-v-fix1-signed-20261221-r1.apk",
+  "sha256": "10f630ceff1881241ec46d193cd015251a97589515f1c2788344f60fab132593",
+  "size": 37660673,
+  "fileName": "MZ-BIDA-v-fix1-signed-20261221-r1.apk",
+  "notes": "Sửa vật lí, thêm Snooker và cập nhật trong game.",
+  "mandatory": false
+}
