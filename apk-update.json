@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "package": "com.zhou.bida98phang",
-  "versionCode": 14,
-  "versionName": "v-fix3",
-  "apkUrl": "https://namh38873-code.github.io/mz-bida-updates/apk/MZ-BIDA-v-fix3-signed-20261221-r3.apk",
-  "sha256": "b0932a1cc31a793efe4247c015f14e332aa759560307337679825db219671a40",
-  "size": 37677057,
-  "fileName": "MZ-BIDA-v-fix3-signed-20261221-r3.apk",
-  "notes": "Massé cong rõ như thật + đường ngắm cong tím, nâng cấp đồ họa bàn/bi/cơ, thanh lực và chỗ chỉnh phê/nâng cơ bố cục mới dễ kéo.",
+  "versionCode": 15,
+  "versionName": "v-fix4",
+  "apkUrl": "https://namh38873-code.github.io/mz-bida-updates/apk/MZ-BIDA-v-fix4-signed-20261221-r4.apk",
+  "sha256": "5490cd599ace62996dc0692488a644cc837b0179d5c06148927053a41f8a94d5",
+  "size": 35899393,
+  "fileName": "MZ-BIDA-v-fix4-signed-20261221-r4.apk",
+  "notes": "Massé cong thật, hết lag/nhấp nháy, chạm màn hình điều hướng, phòng bi-a VIP.",
   "mandatory": false
 }
