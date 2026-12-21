@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "package": "com.zhou.bida98phang",
-  "versionCode": 13,
-  "versionName": "v-fix2",
-  "apkUrl": "https://namh38873-code.github.io/mz-bida-updates/apk/MZ-BIDA-v-fix2-signed-20261221-r2.apk",
-  "sha256": "b86a462a778602fa33b28bdca0e0c89b5500b550bdf34e4456b2c8baefd88cd2",
-  "size": 37664769,
-  "fileName": "MZ-BIDA-v-fix2-signed-20261221-r2.apk",
-  "notes": "Sửa vật lí (jump/cắt mỏng/lỗ giữa), thêm Snooker và cập nhật trong game.",
+  "versionCode": 14,
+  "versionName": "v-fix3",
+  "apkUrl": "https://namh38873-code.github.io/mz-bida-updates/apk/MZ-BIDA-v-fix3-signed-20261221-r3.apk",
+  "sha256": "b0932a1cc31a793efe4247c015f14e332aa759560307337679825db219671a40",
+  "size": 37677057,
+  "fileName": "MZ-BIDA-v-fix3-signed-20261221-r3.apk",
+  "notes": "Massé cong rõ như thật + đường ngắm cong tím, nâng cấp đồ họa bàn/bi/cơ, thanh lực và chỗ chỉnh phê/nâng cơ bố cục mới dễ kéo.",
   "mandatory": false
 }
